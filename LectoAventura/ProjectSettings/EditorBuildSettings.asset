@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Inicio.unity
+    guid: aa1ce1de0ddc76b4e9628140c02d774f
+  - enabled: 1
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: 892a0225494a55d43b89e97bd45c1a1c
+  - enabled: 1
+    path: Assets/Scenes/Instrucciones.unity
+    guid: 076224321fce431c9b5dc888ee6d2447
+  - enabled: 1
+    path: Assets/Scenes/ModuloVisualSeleccionar.unity
+    guid: 326d133d6a7646979f6ac2d2344a08c1
+  - enabled: 1
+    path: Assets/Scenes/ModuloEscucharSeleccionar.unity
+    guid: a2224b481d3d47eda7841397da159728
+  - enabled: 1
+    path: Assets/Scenes/FinActividad.unity
+    guid: 8d5f462b063a4ac2a9e559337941926b
+  - enabled: 1
+    path: Assets/Scenes/Resultados.unity
+    guid: 6aa5550346d359649be8abf58ce774f5
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -1,0 +1,29 @@
+<svg width="512" height="160" viewBox="0 0 512 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-8" y="-4" width="528" height="180" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#6B8A73" flood-opacity="0.28"/>
+    </filter>
+    <linearGradient id="base" x1="256" y1="20" x2="256" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9E5AD"/>
+      <stop offset="1" stop-color="#F4C879"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="256" y1="35" x2="256" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF4D5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F8DFA5" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="95" y1="26" x2="205" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="22" y="18" width="468" height="124" rx="38" fill="url(#base)"/>
+    <rect x="22" y="18" width="468" height="124" rx="38" stroke="#B88B45" stroke-width="5"/>
+    <rect x="39" y="35" width="434" height="90" rx="28" fill="url(#inner)"/>
+    <rect x="39" y="35" width="434" height="90" rx="28" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="4"/>
+    <path d="M78 53C92 41 142 38 180 46C141 52 109 65 82 86C74 75 70 61 78 53Z" fill="url(#shine)"/>
+    <path d="M62 98C58 93 58 66 65 60" stroke="#E6B45E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M450 62C456 70 458 91 450 100" stroke="#D39E50" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>
